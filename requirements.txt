@@ -1,0 +1,8 @@
+streamlit
+requests
+pdfplumber
+python-docx
+trafilatura
+beautifulsoup4
+ddgs
+playwright
